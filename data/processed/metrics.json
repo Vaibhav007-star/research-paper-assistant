@@ -1,0 +1,73 @@
+{
+  "raw_rows": 51774,
+  "unique_papers": 38972,
+  "duplicates_removed": 12802,
+  "vocab_size": 20000,
+  "svd_dims": 48,
+  "explained_variance_ratio_sum": 0.0783,
+  "median_abstract_words": 169,
+  "top_primary_terms": [
+    {
+      "term": "cs.CV",
+      "count": 20478
+    },
+    {
+      "term": "cs.LG",
+      "count": 15973
+    },
+    {
+      "term": "stat.ML",
+      "count": 2521
+    }
+  ],
+  "top_all_terms": [
+    {
+      "term": "cs.CV",
+      "count": 22253
+    },
+    {
+      "term": "cs.LG",
+      "count": 22241
+    },
+    {
+      "term": "stat.ML",
+      "count": 12425
+    },
+    {
+      "term": "cs.AI",
+      "count": 5950
+    },
+    {
+      "term": "eess.IV",
+      "count": 1762
+    },
+    {
+      "term": "cs.RO",
+      "count": 1493
+    },
+    {
+      "term": "cs.CL",
+      "count": 1095
+    },
+    {
+      "term": "cs.NE",
+      "count": 1014
+    },
+    {
+      "term": "cs.CR",
+      "count": 590
+    },
+    {
+      "term": "math.OC",
+      "count": 583
+    },
+    {
+      "term": "eess.SP",
+      "count": 480
+    },
+    {
+      "term": "cs.GR",
+      "count": 446
+    }
+  ]
+}
